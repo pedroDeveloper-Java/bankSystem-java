@@ -32,7 +32,7 @@ bankSystem-java/
 
 1. Clone this repository to your local machine:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/pedroDeveloper-java/bankSystem-java.git
    ```
 
 2. Navigate to the source directory:
